@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tirajou — le logiciel de gestion des ateliers d'impression</title>
+<meta name="description" content="Tirajou enregistre les tirages, les règlements, les clients débiteurs, les fournisseurs et la trésorerie d'un atelier d'impression. Téléchargeable pour Windows, gratuit 30 jours.">
+<meta property="og:title" content="Tirajou — la gestion d'un atelier d'impression">
+<meta property="og:description" content="Tirages, règlements, créances, fournisseurs et trésorerie. Sans Internet, en francs CFA.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================================================================
+     À REFAIRE À CHAQUE NOUVELLE VERSION (cherchez le mot VERSION) :
+       1. l'adresse du bouton de téléchargement
+       2. la ligne « Version 0.1.0 · 118 Mo » juste en dessous
+     =================================================================== -->
+
+<header class="barre">
+  <div class="dedans barre-dedans">
+    <a class="marque" href="index.html">
+      <span class="marque-sigle">WA</span>
+      <span class="marque-nom">West Africa<br><span>Tech Solution</span></span>
+    </a>
+    <nav class="menu">
+      <a href="index.html#produits">Produits</a>
+      <a href="index.html#services">Services</a>
+      <a href="#telecharger">Télécharger</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================ OUVERTURE ============================ -->
+  <section class="ouverture">
+    <div class="dedans ouverture-texte">
+      <p class="surtitre">Un logiciel West Africa Tech Solution</p>
+      <h1>Tirajou</h1>
+      <p class="chapo">
+        La gestion complète d'un atelier d'impression : les tirages, ce qui est
+        payé, ce qui reste dû, les fournisseurs et la trésorerie. Sur votre
+        poste, sans connexion Internet, en francs CFA.
+      </p>
+      <div class="boutons">
+        <a class="bouton bouton-clair" href="#telecharger">Télécharger pour Windows</a>
+        <a class="bouton bouton-fantome" href="index.html#contact">Demander une démonstration</a>
+      </div>
+    </div>
+
+    <div class="dedans">
+      <figure class="capture">
+        <img src="apercu-tirajou.png" width="1700" height="850"
+             alt="L'écran Rapports de Tirajou : chiffre d'affaires, encaissements, charges et solde de trésorerie, et l'évolution mois par mois sur un an.">
+        <figcaption>L'écran Rapports de Tirajou. Les chiffres sont ceux d'un atelier de démonstration.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================ FONCTIONS ============================ -->
+  <section class="bloc">
+    <div class="dedans">
+      <p class="surtitre surtitre-sombre">Ce qu'il fait</p>
+      <h2>Le problème qu'il résout</h2>
+      <p class="intro">
+        Un atelier vit de commandes nombreuses et petites, souvent payées en
+        plusieurs fois. Au bout de quelques mois, plus personne ne sait
+        précisément qui doit quoi. Tirajou est fait pour ça, et pour ça
+        seulement.
+      </p>
+
+      <div class="grille-fonctions">
+        <article>
+          <h3>Tirages et commandes</h3>
+          <p>Client, date, produit, quantité, prix unitaire. Les totaux, la
+          remise et la TVA se calculent seuls. Les 21 prestations courantes
+          sont déjà au catalogue.</p>
+        </article>
+        <article>
+          <h3>Règlements et acomptes</h3>
+          <p>Comptant, acompte ou solde — en espèces, Mobile Money, virement ou
+          chèque. Le reste dû se recalcule à chaque versement.</p>
+        </article>
+        <article>
+          <h3>Clients débiteurs</h3>
+          <p>Une page par client : toutes ses opérations dans l'ordre, le cumul
+          dû et l'âge de chaque dette. Un plafond d'encours peut bloquer les
+          nouvelles commandes.</p>
+        </article>
+        <article>
+          <h3>Fournisseurs et dépenses</h3>
+          <p>Papier, encre, toner, consommables : les achats avec leur reste à
+          payer, et les dépenses générales classées par catégorie.</p>
+        </article>
+        <article>
+          <h3>Documents imprimables</h3>
+          <p>Reçu, facture, devis ou proforma, relevé de compte, bon de
+          commande. En PDF, à vos coordonnées, prêts à envoyer.</p>
+        </article>
+        <article>
+          <h3>Rapports et trésorerie</h3>
+          <p>Chiffre d'affaires, encaissements, créances et trésorerie, par
+          client et par période. Exportables vers Excel.</p>
+        </article>
+      </div>
+
+      <div class="atouts">
+        <div><strong>Sans Internet.</strong> Vos données sont un fichier sur
+        votre disque. Rien ne sort de la boutique.</div>
+        <div><strong>Plusieurs postes.</strong> Les ordinateurs du même réseau
+        se synchronisent avec un code à six chiffres.</div>
+        <div><strong>Sur votre téléphone.</strong> Le gérant consulte les
+        chiffres du jour depuis le réseau de l'atelier.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== TÉLÉCHARGER =========================== -->
+  <section id="telecharger" class="telecharger">
+    <div class="dedans telecharger-dedans">
+      <h2>Essayez-le aujourd'hui</h2>
+      <p class="chapo">
+        Trente jours gratuits, sur trois postes, sans clé à saisir et sans
+        carte bancaire.
+      </p>
+      <!-- VERSION : l'adresse change à chaque nouvelle version -->
+      <a class="bouton bouton-clair bouton-gros"
+         href="https://github.com/westafricatechsolution/tirajou/releases/download/v0.1.0/Tirajou-0.1.0-installateur.exe">
+        Télécharger Tirajou pour Windows
+      </a>
+      <!-- VERSION : le numéro et le poids ci-dessous aussi -->
+      <p class="mention">Version 0.1.0 &middot; 118 Mo &middot; Windows 10 ou 11, 64 bits</p>
+
+      <ol class="etapes">
+        <li>
+          <h3>Téléchargez le fichier</h3>
+          <p>Votre navigateur vous demandera de confirmer : cliquez sur
+          <strong>Conserver</strong>.</p>
+        </li>
+        <li>
+          <h3>Ouvrez-le</h3>
+          <p>Windows affichera « Windows a protégé votre ordinateur » : cliquez
+          sur <strong>Informations complémentaires</strong>, puis sur
+          <strong>Exécuter quand même</strong>. C'est normal — notre certificat
+          d'éditeur est en cours d'acquisition.</p>
+        </li>
+        <li>
+          <h3>Renseignez votre atelier</h3>
+          <p>Nom, téléphone, adresse. Vous pouvez commencer à saisir vos
+          commandes dans la minute.</p>
+        </li>
+      </ol>
+
+      <p class="mention">
+        Une question avant de vous lancer ?
+        <a href="https://wa.me/221760287221">Écrivez-nous sur WhatsApp</a>,
+        ou demandez-nous une installation sur place.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ RETOUR ============================== -->
+  <section class="bloc bloc-gris">
+    <div class="dedans retour">
+      <h2>Un autre métier, un autre logiciel</h2>
+      <p class="intro">
+        Tirajou est le premier de nos outils. Si vous cherchez un logiciel pour
+        votre propre activité, dites-nous comment vous travaillez.
+      </p>
+      <div class="boutons">
+        <a class="bouton bouton-clair" href="index.html#produits">Voir tous nos produits</a>
+        <a class="bouton bouton-fantome bouton-sombre" href="index.html#contact">Nous écrire</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="dedans pied-dedans">
+    <p>© <span class="annee">2026</span> West Africa Tech Solution — Dakar, Sénégal</p>
+    <p><a href="index.html">Accueil</a> · <a href="index.html#services">Services</a> · <a href="index.html#contact">Contact</a></p>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.annee').forEach((e) => { e.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>
